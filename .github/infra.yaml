@@ -82,7 +82,21 @@ spec:
     automated_security_fixes: false
     private_vulnerability_reporting: false
   rulesets:
-  - name: Default
+  - name: default
+    target: branch
+    enforcement: active
+    bypass_actors: []
+    conditions:
+      ref_name:
+        include:
+        - ~DEFAULT_BRANCH
+    rules:
+      non_fast_forward: true
+      deletion: true
+      creation: false
+      required_linear_history: false
+      required_signatures: true
+  - name: pull-request-gate
     target: branch
     enforcement: active
     bypass_actors:
@@ -93,16 +107,18 @@ spec:
         include:
         - ~DEFAULT_BRANCH
     rules:
-      non_fast_forward: true
-      update: false
-      deletion: true
-      creation: false
-      required_linear_history: false
-      required_signatures: true
+      pull_request:
+        required_approving_review_count: 0
+        dismiss_stale_reviews_on_push: false
+        require_code_owner_review: false
+        require_last_push_approval: false
+        required_review_thread_resolution: true
       required_status_checks:
         strict_required_status_checks_policy: true
         contexts:
         - context: Release checks
+          app: github-actions
+        - context: scan / betterleaks
           app: github-actions
   variables:
   - name: APP_ID
