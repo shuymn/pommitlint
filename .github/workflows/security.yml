@@ -11,5 +11,4 @@ jobs:
   scan:
     permissions:
       contents: read
-      pull-requests: write
-    uses: shuymn/github-actions/.github/workflows/security.yml@e3d3485d66cf3fe598d8954fff89e81c5cac57e0
+    uses: shuymn/github-actions/.github/workflows/security.yml@1916da75f157ecc1b104aa6d7f3435e612be075e # main
