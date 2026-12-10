@@ -6,7 +6,7 @@ Use this file only when the task explicitly points to repository-specific toolin
 
 - Use mise tasks (`mise run <task>`, list with `mise tasks`) as the single interface for local development, CI, and git hooks.
 - `mise.toml` is the source of truth for task definitions, tool versions, and project-local cache paths under `.cache/`.
-- `mise.toml` declares each tool by major version; `mise.lock` (`locked = true`) pins the exact versions. `.github/workflows/mise-update.yml` advances the lockfile daily; Renovate's mise manager is disabled.
+- `mise.toml` declares each tool by major version; `mise.lock` (`locked = true`) pins the exact versions. `.github/workflows/mise-update.yml` calls the shared `mise-update.yml` workflow of `shuymn/github-actions`, which advances the lockfile daily through a pull request; the shared Renovate preset turns Renovate's mise manager off.
 
 ## Hooks and CI
 
