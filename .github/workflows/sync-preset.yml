@@ -29,7 +29,7 @@ jobs:
 
       - uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
         with:
-          version: 2026.12.16
+          version: 2026.12.18
 
       # Always regenerate from the current lockfile; an older sync commit is not
       # evidence that a refreshed Renovate branch still has the correct preset.
