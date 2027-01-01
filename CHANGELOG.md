@@ -1,5 +1,74 @@
 # Changelog
 
+## [v2.0.6](https://github.com/shuymn/pommitlint/compare/v2.0.5...v2.0.6) - 2027-01-01
+
+- chore(deps): update dependency jdx/mise to v2026.11.11 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/110
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/112
+- chore(deps): update dependency jdx/mise to v2026.11.12 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/113
+- chore(deps): update jdx/mise-action action to v5.3.0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/114
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/115
+- chore(deps): update dependency jdx/mise to v2026.11.13 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/116
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/117
+- chore(deps): update dependency jdx/mise to v2026.11.14 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/118
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/119
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/120
+- chore(deps): update jdx/mise-action action to v5.4.0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/121
+- chore(deps): update dependency jdx/mise to v2026.11.15 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/123
+- chore(deps): update dependency jdx/mise to v2026.11.16 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/124
+- chore(deps): update dependency jdx/mise to v2026.12.0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/125
+- chore(deps): update jdx/mise-action action to v5.5.0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/127
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/128
+- chore(deps): update dependency jdx/mise to v2026.12.1 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/129
+- chore(deps): update dependency jdx/mise to v2026.12.2 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/130
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/131
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/132
+- chore(deps): update dependency jdx/mise to v2026.12.3 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/133
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/134
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/135
+- chore(deps): update dependency jdx/mise to v2026.12.4 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/136
+- chore(deps): update dependency jdx/mise to v2026.12.5 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/138
+- ci: track shuymn/github-actions main in shared callers by @shuymn in https://github.com/shuymn/pommitlint/pull/137
+- chore(deps): update shuymn/github-actions digest to c271802 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/139
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/141
+- ci: call the shared mise-update workflow by @shuymn in https://github.com/shuymn/pommitlint/pull/140
+- chore: split the main ruleset into default and pull-request-gate by @shuymn in https://github.com/shuymn/pommitlint/pull/143
+- chore(deps): update jdx/mise-action action to v5.6.0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/145
+- chore(deps): update go toolchain directive to v1.27.5 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/144
+- chore(deps): update shuymn/github-actions digest to 525135f by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/142
+- chore(deps): update dependency jdx/mise to v2026.12.6 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/147
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/148
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/149
+- chore(deps): update dependency jdx/mise to v2026.12.7 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/150
+- chore(deps): update jdx/mise-action action to v5.6.1 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/151
+- chore(deps): update shuymn/github-actions digest to 67a6331 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/152
+- chore(deps): update dependency jdx/mise to v2026.12.9 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/153
+- chore(deps): update jdx/mise-action action to v5.6.2 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/154
+- chore(deps): update dependency jdx/mise to v2026.12.10 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/155
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/156
+- chore(deps): update dependency jdx/mise to v2026.12.11 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/157
+- chore(deps): update shuymn/github-actions digest to 473f7a0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/158
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/159
+- chore(deps): update songmu/tagpr action to v1.22.1 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/162
+- chore(deps): update actions/create-github-app-token action to v3.5.0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/163
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/164
+- chore(deps): update dependency jdx/mise to v2026.12.14 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/161
+- chore(deps): update shuymn/github-actions digest to 3ef971a by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/160
+- chore(deps): update dependency jdx/mise to v2026.12.15 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/165
+- chore(deps): update dependency jdx/mise to v2026.12.16 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/166
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/167
+- chore(deps): update jdx/mise-action action to v5.7.0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/168
+- chore(deps): update shuymn/github-actions digest to f14bcc0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/169
+- chore(deps): update dependency jdx/mise to v2026.12.18 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/170
+- chore(deps): update jdx/mise-action action to v5.7.1 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/172
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/173
+- chore(deps): update dependency jdx/mise to v2026.12.19 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/171
+- chore(deps): update shuymn/github-actions digest to 7a0ad30 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/174
+- Update mise tools by @pommitlint-maintainer[bot] in https://github.com/shuymn/pommitlint/pull/175
+- chore(deps): update dependency jdx/mise to v2026.12.20 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/176
+- chore(deps): update dependency jdx/mise to v2026.12.21 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/177
+- chore(deps): update jdx/mise-action action to v5.8.0 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/178
+- chore(deps): update shuymn/github-actions digest to 92e2f27 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/179
+
 ## [v2.0.5](https://github.com/shuymn/pommitlint/compare/v2.0.4...v2.0.5) - 2026-11-22
 
 - chore(deps): update go toolchain directive to v1.27.3 by @renovate[bot] in https://github.com/shuymn/pommitlint/pull/99
